@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" width="200mm" height="150mm">
+
+  <!-- Zemin -->
+  <rect width="200" height="150" fill="#F5EDD6"/>
+
+  <!-- Dış çerçeve -->
+  <rect x="5" y="5" width="190" height="140" fill="none" stroke="#C4916A" stroke-width="0.4" opacity="0.6"/>
+
+  <!-- Üst: Küçük marka adı -->
+  <text x="100" y="22"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-weight="bold"
+        font-size="11"
+        letter-spacing="2"
+        fill="#2C1810">URLA600</text>
+
+  <!-- Üst çizgi -->
+  <line x1="16" y1="28" x2="184" y2="28" stroke="#C4916A" stroke-width="0.5"/>
+
+  <!-- Hikâye metni -->
+  <text x="100" y="48"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-style="italic"
+        font-size="8.5"
+        fill="#2C1810">Bu zeytin, MÖ 600'den bu yana</text>
+
+  <text x="100" y="60"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-style="italic"
+        font-size="8.5"
+        fill="#2C1810">aynı toprakta kök salar.</text>
+
+  <text x="100" y="78"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="8"
+        fill="#2C1810">URLA600 Sızma, günlük sofraların</text>
+
+  <text x="100" y="90"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="8"
+        fill="#2C1810">kültürel mirasla buluştuğu noktasıdır.</text>
+
+  <!-- Orta çizgi -->
+  <line x1="60" y1="102" x2="140" y2="102" stroke="#C4916A" stroke-width="0.4" opacity="0.7"/>
+
+  <!-- Teknik bilgiler -->
+  <text x="100" y="114"
+        text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="6.5"
+        fill="#2C1810">Erken hasat — Soğuk sıkım — Natürel sızma</text>
+
+  <text x="100" y="124"
+        text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="6.5"
+        fill="#2C1810">Serbest yağ asitliği: ≤ %0,5</text>
+
+  <text x="100" y="134"
+        text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="6.5"
+        fill="#2C1810">Urla, İzmir — Türkiye  |  Hasat yılı: [YYYY]</text>
+
+  <!-- Alt çizgi -->
+  <line x1="16" y1="140" x2="184" y2="140" stroke="#C4916A" stroke-width="0.5"/>
+
+  <!-- Web sitesi -->
+  <text x="100" y="148"
+        text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="6"
+        fill="#8C8680">urla600.com</text>
+
+</svg>

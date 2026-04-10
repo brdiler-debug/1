@@ -206,4 +206,28 @@ Hasat: [TARİH] — [BAHÇE ADI]
 
 ---
 
+## 8. SVG Etiket Dosyaları
+
+Tüm ambalaj etiket tasarımları `labels/` klasöründe SVG formatında bulunmaktadır.
+
+| Dosya | Ürün | Format |
+|-------|------|--------|
+| `sizma-5lt-teneke-on.svg` | Sızma 5 lt teneke | 200×150 mm |
+| `sizma-5lt-teneke-arka.svg` | Sızma 5 lt teneke arka | 200×150 mm |
+| `sizma-1lt-teneke-on.svg` | Sızma 1 lt teneke | 130×100 mm |
+| `sizma-1lt-teneke-arka.svg` | Sızma 1 lt teneke arka | 130×100 mm |
+| `erken-orta-500ml-teneke-on.svg` | Erken hasat orta iyi 500 ml teneke | 120×90 mm |
+| `erken-orta-500ml-teneke-arka.svg` | Erken hasat orta iyi 500 ml teneke arka | 120×90 mm |
+| `erken-cok-500ml-sise-on.svg` | Erken hasat çok iyi 500 ml şişe | 90×130 mm |
+| `erken-cok-500ml-sise-arka.svg` | Erken hasat çok iyi 500 ml şişe arka | 90×130 mm |
+| `erken-cok-750ml-sise-on.svg` | Erken hasat çok iyi 750 ml şişe | 90×150 mm |
+| `erken-cok-750ml-sise-arka.svg` | Erken hasat çok iyi 750 ml şişe arka | 90×150 mm |
+
+### Tasarım Notları
+- SVG dosyaları vektörel — baskıya hazır, boyutsuz ölçeklenir
+- Kullanılan fontlar sistem fontudur (Georgia, Helvetica Neue/Arial); baskı için profesyonel font gömme gerekir
+- `[YYYY]` alanları hasat yılıyla, `[xxx]` alanları seri numarasıyla değiştirilecektir
+
+---
+
 *URLA600 Marka Kılavuzu — v1.0 | Nisan 2026*

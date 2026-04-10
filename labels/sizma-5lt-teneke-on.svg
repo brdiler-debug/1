@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" width="200mm" height="150mm">
+
+  <!-- Zemin -->
+  <rect width="200" height="150" fill="#F5EDD6"/>
+
+  <!-- Dış çerçeve -->
+  <rect x="5" y="5" width="190" height="140" fill="none" stroke="#C4916A" stroke-width="0.4" opacity="0.6"/>
+
+  <!-- Amfora silüeti — arka plan, soluk -->
+  <g transform="translate(100, 88) scale(0.68)" opacity="0.07">
+    <path fill="#2C1810" d="M 6,-47 C 8,-44 8,-40 7,-36 C 10,-30 22,-22 22,-15 C 20,-5 19,8 16,25 C 13,35 8,42 0,48 C -8,42 -13,35 -16,25 C -19,8 -20,-5 -22,-15 C -22,-22 -10,-30 -7,-36 C -8,-40 -8,-44 -6,-47 Z"/>
+    <path fill="none" stroke="#2C1810" stroke-width="3.5" stroke-linecap="round" d="M -22,-15 C -32,-9 -32,6 -22,6"/>
+    <path fill="none" stroke="#2C1810" stroke-width="3.5" stroke-linecap="round" d="M 22,-15 C 32,-9 32,6 22,6"/>
+  </g>
+
+  <!-- Üst yatay çizgi -->
+  <line x1="16" y1="34" x2="184" y2="34" stroke="#C4916A" stroke-width="0.5"/>
+
+  <!-- URLA600 — ana marka adı -->
+  <text x="100" y="64"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-weight="bold"
+        font-size="32"
+        letter-spacing="3"
+        fill="#2C1810">URLA600</text>
+
+  <!-- Alt yatay çizgi -->
+  <line x1="16" y1="72" x2="184" y2="72" stroke="#C4916A" stroke-width="0.5"/>
+
+  <!-- ARKEOLOJİK SERİ -->
+  <text x="100" y="87"
+        text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="6.5"
+        letter-spacing="4"
+        fill="#2C1810">ARKEOLOJİK SERİ</text>
+
+  <!-- Toprak Hatırlar — slogan -->
+  <text x="100" y="110"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-style="italic"
+        font-size="14"
+        fill="#2C1810">Toprak Hatırlar</text>
+
+  <!-- SIZMA — ürün tipi -->
+  <text x="100" y="125"
+        text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="6"
+        letter-spacing="5"
+        fill="#8C8680">S I Z M A</text>
+
+  <!-- Alt yatay çizgi -->
+  <line x1="16" y1="134" x2="184" y2="134" stroke="#C4916A" stroke-width="0.5"/>
+
+  <!-- Natürel Sızma Zeytinyağı — sol alt -->
+  <text x="18" y="145"
+        text-anchor="start"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="5.5"
+        fill="#8C8680">Natürel Sızma Zeytinyağı</text>
+
+  <!-- Hacim — sağ alt -->
+  <text x="182" y="145"
+        text-anchor="end"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="7"
+        font-weight="bold"
+        fill="#2C1810">5 lt</text>
+
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 150" width="90mm" height="150mm">
+
+  <!-- Zemin -->
+  <rect width="90" height="150" fill="#F5EDD6"/>
+
+  <!-- Dış çerçeve -->
+  <rect x="4" y="4" width="82" height="142" fill="none" stroke="#C9A84C" stroke-width="0.5" opacity="0.7"/>
+
+  <!-- Küçük marka adı -->
+  <text x="45" y="17"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-weight="bold"
+        font-size="9"
+        letter-spacing="2"
+        fill="#2C1810">URLA600</text>
+
+  <!-- RESERVE -->
+  <text x="45" y="25"
+        text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="4.5"
+        letter-spacing="4"
+        fill="#C9A84C">R E S E R V E</text>
+
+  <!-- Üst çizgi -->
+  <line x1="11" y1="31" x2="79" y2="31" stroke="#C9A84C" stroke-width="0.5"/>
+
+  <!-- Hikâye — daha fazla alan, daha tam metin -->
+  <text x="45" y="46"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-style="italic"
+        font-size="7.5"
+        fill="#2C1810">MÖ 600. İyonya kıyılarında</text>
+
+  <text x="45" y="57"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-style="italic"
+        font-size="7.5"
+        fill="#2C1810">bir meyve, ilk kez taşta sıkıldı.</text>
+
+  <text x="45" y="73"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="7"
+        fill="#2C1810">O günden bu yana aynı toprak,</text>
+
+  <text x="45" y="84"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="7"
+        fill="#2C1810">aynı iklim, aynı sabır.</text>
+
+  <text x="45" y="96"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="7"
+        fill="#2C1810">Bu geleneği icat etmedik —</text>
+
+  <text x="45" y="107"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="7"
+        fill="#2C1810">sadece sürdürüyoruz.</text>
+
+  <!-- Vurgu cümle -->
+  <text x="45" y="122"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-style="italic"
+        font-size="8"
+        fill="#2C1810">Toprak hatırlar. Siz de hatırlayın.</text>
+
+  <!-- Orta çizgi -->
+  <line x1="22" y1="130" x2="68" y2="130" stroke="#C9A84C" stroke-width="0.4" opacity="0.8"/>
+
+  <!-- Teknik bilgiler -->
+  <text x="45" y="137"
+        text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="5"
+        fill="#2C1810">Erken hasat — Soğuk sıkım  |  Asitlik: ≤ %0,5</text>
+
+  <text x="45" y="145"
+        text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="5"
+        fill="#2C1810">Urla, İzmir  |  Hasat: [YYYY]  |  urla600.com</text>
+
+</svg>

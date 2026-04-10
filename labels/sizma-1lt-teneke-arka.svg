@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 100" width="130mm" height="100mm">
+
+  <!-- Zemin -->
+  <rect width="130" height="100" fill="#F5EDD6"/>
+
+  <!-- Dış çerçeve -->
+  <rect x="4" y="4" width="122" height="92" fill="none" stroke="#C4916A" stroke-width="0.4" opacity="0.6"/>
+
+  <!-- Küçük marka adı — üst -->
+  <text x="65" y="16"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-weight="bold"
+        font-size="9"
+        letter-spacing="2"
+        fill="#2C1810">URLA600</text>
+
+  <!-- Üst çizgi -->
+  <line x1="12" y1="21" x2="118" y2="21" stroke="#C4916A" stroke-width="0.5"/>
+
+  <!-- Hikâye -->
+  <text x="65" y="34"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-style="italic"
+        font-size="7"
+        fill="#2C1810">Bu zeytin, MÖ 600'den bu yana</text>
+
+  <text x="65" y="44"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-style="italic"
+        font-size="7"
+        fill="#2C1810">aynı toprakta kök salar.</text>
+
+  <text x="65" y="57"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="6.5"
+        fill="#2C1810">URLA600 Sızma, günlük sofraların</text>
+
+  <text x="65" y="66"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="6.5"
+        fill="#2C1810">kültürel mirasla buluştuğu noktasıdır.</text>
+
+  <!-- Orta çizgi -->
+  <line x1="40" y1="74" x2="90" y2="74" stroke="#C4916A" stroke-width="0.4" opacity="0.7"/>
+
+  <!-- Teknik bilgiler -->
+  <text x="65" y="82"
+        text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="5.5"
+        fill="#2C1810">Erken hasat — Soğuk sıkım  |  Asitlik: ≤ %0,5</text>
+
+  <text x="65" y="90"
+        text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="5.5"
+        fill="#2C1810">Urla, İzmir — Türkiye  |  Hasat: [YYYY]</text>
+
+  <!-- Alt çizgi -->
+  <line x1="12" y1="94" x2="118" y2="94" stroke="#C4916A" stroke-width="0.5"/>
+
+  <!-- Web sitesi -->
+  <text x="65" y="99"
+        text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="5"
+        fill="#8C8680">urla600.com</text>
+
+</svg>

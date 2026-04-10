@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 150" width="90mm" height="150mm">
+
+  <!-- Zemin -->
+  <rect width="90" height="150" fill="#F5EDD6"/>
+
+  <!-- Dış çerçeve — Bronz -->
+  <rect x="4" y="4" width="82" height="142" fill="none" stroke="#C9A84C" stroke-width="0.5" opacity="0.7"/>
+
+  <!-- RESERVE şeridi -->
+  <rect x="4" y="14" width="82" height="10" fill="#C9A84C" opacity="0.12"/>
+  <text x="45" y="22"
+        text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="5"
+        letter-spacing="5"
+        fill="#C9A84C">R E S E R V E</text>
+
+  <!-- Amfora silüeti — tam boy, daha büyük -->
+  <g transform="translate(45, 90) scale(0.95)" opacity="0.07">
+    <path fill="#2C1810" d="M 6,-47 C 8,-44 8,-40 7,-36 C 10,-30 22,-22 22,-15 C 20,-5 19,8 16,25 C 13,35 8,42 0,48 C -8,42 -13,35 -16,25 C -19,8 -20,-5 -22,-15 C -22,-22 -10,-30 -7,-36 C -8,-40 -8,-44 -6,-47 Z"/>
+    <path fill="none" stroke="#2C1810" stroke-width="3.5" stroke-linecap="round" d="M -22,-15 C -32,-9 -32,6 -22,6"/>
+    <path fill="none" stroke="#2C1810" stroke-width="3.5" stroke-linecap="round" d="M 22,-15 C 32,-9 32,6 22,6"/>
+  </g>
+
+  <!-- Üst çizgi -->
+  <line x1="11" y1="32" x2="79" y2="32" stroke="#C9A84C" stroke-width="0.5"/>
+
+  <!-- URLA600 — büyük -->
+  <text x="45" y="60"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-weight="bold"
+        font-size="22"
+        letter-spacing="2"
+        fill="#2C1810">URLA600</text>
+
+  <!-- Alt çizgi -->
+  <line x1="11" y1="68" x2="79" y2="68" stroke="#C9A84C" stroke-width="0.5"/>
+
+  <!-- ARKEOLOJİK SERİ -->
+  <text x="45" y="80"
+        text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="5"
+        letter-spacing="3"
+        fill="#2C1810">ARKEOLOJİK SERİ</text>
+
+  <!-- Toprak Hatırlar — daha büyük alan var -->
+  <text x="45" y="104"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-style="italic"
+        font-size="12"
+        fill="#2C1810">Toprak Hatırlar</text>
+
+  <!-- 2600 yıl referansı — ekstra alan için -->
+  <text x="45" y="118"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="6.5"
+        fill="#8C8680">2600 yıllık bir geleneğin bugünkü yorumu</text>
+
+  <!-- ERKEN HASAT · ÇOK İYİ -->
+  <text x="45" y="130"
+        text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="4.8"
+        letter-spacing="2"
+        fill="#C9A84C">ERKEN HASAT  ·  ÇOK İYİ</text>
+
+  <!-- Alt çizgi -->
+  <line x1="11" y1="136" x2="79" y2="136" stroke="#C9A84C" stroke-width="0.5"/>
+
+  <!-- Natürel Sızma — sol alt -->
+  <text x="13" y="144"
+        text-anchor="start"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="4.5"
+        fill="#8C8680">Natürel Sızma Zeytinyağı</text>
+
+  <!-- Hacim — sağ alt -->
+  <text x="77" y="144"
+        text-anchor="end"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="6"
+        font-weight="bold"
+        fill="#2C1810">750 ml</text>
+
+</svg>

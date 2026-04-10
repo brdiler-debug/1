@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" width="120mm" height="90mm">
+
+  <!-- Zemin -->
+  <rect width="120" height="90" fill="#F5EDD6"/>
+
+  <!-- Dış çerçeve — Zeytun yeşili vurgu -->
+  <rect x="4" y="4" width="112" height="82" fill="none" stroke="#6B7C3A" stroke-width="0.4" opacity="0.6"/>
+
+  <!-- Amfora silüeti — arka plan, soluk -->
+  <g transform="translate(60, 52) scale(0.44)" opacity="0.07">
+    <path fill="#2C1810" d="M 6,-47 C 8,-44 8,-40 7,-36 C 10,-30 22,-22 22,-15 C 20,-5 19,8 16,25 C 13,35 8,42 0,48 C -8,42 -13,35 -16,25 C -19,8 -20,-5 -22,-15 C -22,-22 -10,-30 -7,-36 C -8,-40 -8,-44 -6,-47 Z"/>
+    <path fill="none" stroke="#2C1810" stroke-width="3.5" stroke-linecap="round" d="M -22,-15 C -32,-9 -32,6 -22,6"/>
+    <path fill="none" stroke="#2C1810" stroke-width="3.5" stroke-linecap="round" d="M 22,-15 C 32,-9 32,6 22,6"/>
+  </g>
+
+  <!-- Üst çizgi — zeytun rengi -->
+  <line x1="11" y1="20" x2="109" y2="20" stroke="#6B7C3A" stroke-width="0.5"/>
+
+  <!-- URLA600 -->
+  <text x="60" y="40"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-weight="bold"
+        font-size="20"
+        letter-spacing="2"
+        fill="#2C1810">URLA600</text>
+
+  <!-- Alt çizgi -->
+  <line x1="11" y1="46" x2="109" y2="46" stroke="#6B7C3A" stroke-width="0.5"/>
+
+  <!-- ARKEOLOJİK SERİ -->
+  <text x="60" y="56"
+        text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="5"
+        letter-spacing="3.5"
+        fill="#2C1810">ARKEOLOJİK SERİ</text>
+
+  <!-- Toprak Hatırlar -->
+  <text x="60" y="69"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-style="italic"
+        font-size="9.5"
+        fill="#2C1810">Toprak Hatırlar</text>
+
+  <!-- ERKEN HASAT · ORTA İYİ -->
+  <text x="60" y="79"
+        text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="4.8"
+        letter-spacing="2"
+        fill="#6B7C3A">ERKEN HASAT  ·  ORTA İYİ</text>
+
+  <!-- Alt çizgi -->
+  <line x1="11" y1="83" x2="109" y2="83" stroke="#6B7C3A" stroke-width="0.5"/>
+
+  <!-- Hacim -->
+  <text x="106" y="89"
+        text-anchor="end"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="6"
+        font-weight="bold"
+        fill="#2C1810">500 ml</text>
+
+  <!-- Tip -->
+  <text x="14" y="89"
+        text-anchor="start"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="4.5"
+        fill="#8C8680">Natürel Sızma Zeytinyağı</text>
+
+</svg>
