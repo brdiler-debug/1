@@ -151,20 +151,33 @@ Urla, İzmir
 500 ml
 ```
 
-### Reserve (Ana Ürün)
+### Reserve (Ana Ürün) — Erken Hasat Çok İyi
 ```
 URLA600
 RESERVE — ARKEOLOJİK SERİ
 
 Toprak Hatırlar
 
-Seçilmiş bahçelerin, seçilmiş hasadı.
-MÖ 600'den bu yana aynı kültürün devamı.
+[ÖN YÜZ]
 
-Erken hasat — Soğuk sıkım — Tek bahçe
-Hasat yılı: [YIL]
+--- ARKA YÜZ ---
 
-500 ml
+MÖ 600. İyonya'da aklın zeytinle birleştiği o ilk an,
+zeytini yağa dönüştürdü.
+
+Toprak hatırlar.
+2600 yıllık hafıza URLA600'de can buldu.
+
+Biz hikâyeyi anlatmıyoruz;
+biz bu hikâyenin kendisiyiz.
+
+———
+
+Erken hasat — Soğuk sıkım — Natürel sızma
+Serbest yağ asitliği: ≤ %0,5
+Urla, İzmir — Türkiye  |  Hasat yılı: [YYYY]
+
+urla600.com
 ```
 
 ### Limited (Ultra Premium)

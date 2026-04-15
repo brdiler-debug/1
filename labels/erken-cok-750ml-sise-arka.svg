@@ -26,67 +26,65 @@
   <!-- Üst çizgi -->
   <line x1="11" y1="31" x2="79" y2="31" stroke="#C9A84C" stroke-width="0.5"/>
 
-  <!-- Hikâye — daha fazla alan, daha tam metin -->
+  <!-- Paragraf 1 — daha fazla alan, daha büyük font -->
   <text x="45" y="46"
         text-anchor="middle"
         font-family="Georgia, 'Times New Roman', serif"
         font-style="italic"
         font-size="7.5"
-        fill="#2C1810">MÖ 600. İyonya kıyılarında</text>
+        fill="#2C1810">MÖ 600. İyonya'da aklın</text>
 
   <text x="45" y="57"
         text-anchor="middle"
         font-family="Georgia, 'Times New Roman', serif"
         font-style="italic"
         font-size="7.5"
-        fill="#2C1810">bir meyve, ilk kez taşta sıkıldı.</text>
+        fill="#2C1810">zeytinle birleştiği o ilk an,</text>
 
-  <text x="45" y="73"
-        text-anchor="middle"
-        font-family="Georgia, 'Times New Roman', serif"
-        font-size="7"
-        fill="#2C1810">O günden bu yana aynı toprak,</text>
-
-  <text x="45" y="84"
-        text-anchor="middle"
-        font-family="Georgia, 'Times New Roman', serif"
-        font-size="7"
-        fill="#2C1810">aynı iklim, aynı sabır.</text>
-
-  <text x="45" y="96"
-        text-anchor="middle"
-        font-family="Georgia, 'Times New Roman', serif"
-        font-size="7"
-        fill="#2C1810">Bu geleneği icat etmedik —</text>
-
-  <text x="45" y="107"
-        text-anchor="middle"
-        font-family="Georgia, 'Times New Roman', serif"
-        font-size="7"
-        fill="#2C1810">sadece sürdürüyoruz.</text>
-
-  <!-- Vurgu cümle -->
-  <text x="45" y="122"
+  <text x="45" y="68"
         text-anchor="middle"
         font-family="Georgia, 'Times New Roman', serif"
         font-style="italic"
-        font-size="8"
-        fill="#2C1810">Toprak hatırlar. Siz de hatırlayın.</text>
+        font-size="7.5"
+        fill="#2C1810">zeytini yağa dönüştürdü.</text>
+
+  <!-- Toprak hatırlar — slogan, vurgu, bronz -->
+  <text x="45" y="86"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-style="italic"
+        font-size="9.5"
+        fill="#C9A84C">Toprak hatırlar.</text>
+
+  <!-- Paragraf 2 -->
+  <text x="45" y="101"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="7.5"
+        fill="#2C1810">2600 yıllık hafıza</text>
+
+  <text x="45" y="112"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="7.5"
+        fill="#2C1810">URLA600'de can buldu.</text>
 
   <!-- Orta çizgi -->
-  <line x1="22" y1="130" x2="68" y2="130" stroke="#C9A84C" stroke-width="0.4" opacity="0.8"/>
+  <line x1="28" y1="121" x2="62" y2="121" stroke="#C9A84C" stroke-width="0.4" opacity="0.6"/>
 
-  <!-- Teknik bilgiler -->
-  <text x="45" y="137"
+  <!-- Son cümle -->
+  <text x="45" y="132"
         text-anchor="middle"
-        font-family="'Helvetica Neue', Arial, sans-serif"
-        font-size="5"
-        fill="#2C1810">Erken hasat — Soğuk sıkım  |  Asitlik: ≤ %0,5</text>
+        font-family="Georgia, 'Times New Roman', serif"
+        font-style="italic"
+        font-size="7"
+        fill="#2C1810">Biz hikâyeyi anlatmıyoruz;</text>
 
-  <text x="45" y="145"
+  <text x="45" y="143"
         text-anchor="middle"
-        font-family="'Helvetica Neue', Arial, sans-serif"
-        font-size="5"
-        fill="#2C1810">Urla, İzmir  |  Hasat: [YYYY]  |  urla600.com</text>
+        font-family="Georgia, 'Times New Roman', serif"
+        font-style="italic"
+        font-size="7"
+        fill="#2C1810">biz bu hikâyenin kendisiyiz.</text>
 
 </svg>
