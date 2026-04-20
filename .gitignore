@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.env.local
+*.png
+*.jpg
+*.jpeg
+node_modules/
+.next/
+package-lock.json
+*.htm
+.claude/
